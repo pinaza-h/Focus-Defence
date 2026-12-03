@@ -1,5 +1,5 @@
 
-# Focus-Defence 🛡️📱
+# Focus-Defence 
 
 An intelligent, privacy-first real-time computer vision anti-distraction system that detects **cell phone usage** during study or work sessions to protect your deep focus.
 
@@ -7,7 +7,7 @@ All video processing runs **100% locally in memory** — zero frames are ever sa
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **High-Accuracy Phone & Presence Detection**: Powered by **YOLOv8 Small (`yolov8s`)** at `416px` in a dedicated background thread (`20+ FPS` AI on CPU) alongside a threaded DirectShow/MJPG camera reader for smooth `30 FPS` video.
 - **CLAHE Shadow & Contrast Enhancement**: Automatically brightens shadows and sharpens edges for reliable detection in backlit or dim rooms.
@@ -25,7 +25,7 @@ All video processing runs **100% locally in memory** — zero frames are ever sa
 
 ---
 
-## 🎮 Controls
+##  Controls
 
 | Key | Action |
 |:---:|:---|
@@ -73,7 +73,7 @@ All video processing runs **100% locally in memory** — zero frames are ever sa
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 uv run pytest -v
@@ -81,7 +81,7 @@ uv run pytest -v
 
 ---
 
-## 📦 Architecture
+##  Architecture
 
 - `focus_defence/config.py`: CLI + TOML configuration loading and validation
 - `focus_defence/detector.py`: Threaded YOLO + CLAHE detector with context filtering & ONNX export
